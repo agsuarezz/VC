@@ -149,6 +149,7 @@ El sistema procesa la secuencia completa de evaluación `C0142.MP4` (**2.832 fot
 *Fotograma 2141 del vídeo procesado. El HUD muestra 14 coches hacia la cámara y 6 hacia el fondo, junto con la línea de conteo y la lectura de matrículas.*
 
 ### Resultados de la ejecución mostrada
+- **Vídeo procesado completo (`resultado_C0142_tracking.mp4`)**: [Ver vídeo en Google Drive](https://drive.google.com/file/d/1BwSgqonanZWpPuI6EiyJV9gmPkyWK7mZ/view?usp=sharing)
 - **Modelo General de Detección**: **YOLO11 Medium (`yolo11m.pt`)** con inferencia a alta resolución (**`imgsz=1280`**).
 - **Fotogramas procesados**: 2.832 fotogramas (100% del vídeo).
 - **Total personas únicas detectadas**: 90 IDs.
@@ -174,6 +175,7 @@ El sistema procesa la secuencia completa de evaluación `C0142.MP4` (**2.832 fot
 
 ### Extra 4 (+0.25p): Anonimización de Privacidad
 - Modo conmutable de privacidad (`--anonymize`) mediante desenfoque gaussiano adaptativo (`cv2.GaussianBlur`) sobre la totalidad de personas y placas de matrícula localizadas.
+- **Vídeo completo anonimizado (`resultado_C0142_anonimizado.mp4`)**: [Ver vídeo en Google Drive](https://drive.google.com/file/d/1kq3cb6vCLoHvog9wXINEI75AL2MZ4QhE/view?usp=sharing)
 
 ![Fotograma Anonimizado](images/resultado_anonimizacion.jpg)
 *Visualización del modo de privacidad activo: anonimización mediante desenfoque gaussiano de personas y matrículas.*
