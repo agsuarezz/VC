@@ -91,6 +91,10 @@ El reconocimiento utiliza el desplazamiento temporal y tolera pérdidas breves d
 | **Enfado** | **Sorpresa (Taco Tuesday)** | **Gesto de tiro** |
 | ![LeBron Enfado](assets/capturas/lebron_enfado.png) | ![LeBron Sorpresa](assets/capturas/lebron_sorpresa.png) | ![LeBron Tiro](assets/capturas/lebron_tiro.png) |
 
+[Ver vídeo de LeBron (MP4)](assets/demos/lebron.mp4)
+
+![Demostración animada del filtro de LeBron](assets/demos/lebron.gif)
+
 ---
 
 ## 3. Prototipo 2: Filtro del Mago
@@ -111,6 +115,10 @@ La figura se reconoce por su geometría: cierre, proporciones, área, perímetro
 | Doctor Strange (Círculo) | Super Saiyan (Cuadrado) | Sharingan (Triángulo) |
 | :---: | :---: | :---: |
 | ![Mago Doctor Strange](assets/capturas/mago_doctor_strange.png) | ![Mago Super Saiyan](assets/capturas/mago_super_saiyan.png) | ![Mago Sharingan](assets/capturas/mago_sharingan.png) |
+
+[Ver vídeo del Mago (MP4)](assets/demos/mago.mp4)
+
+![Demostración animada del filtro del Mago](assets/demos/mago.gif)
 
 ---
 
@@ -296,6 +304,8 @@ DeepFace evita el entrenamiento y la selección de hiperparámetros, pero requie
 
 ## 7. Controles y Vídeo de Demostración
 
+### Controles
+
 | Tecla | LeBron | Mago |
 | :--- | :--- | :--- |
 | **R** | Iniciar / detener grabación | Iniciar / detener grabación |
@@ -332,6 +342,7 @@ P5/
 ├── lebron/                     # Rostro, manos, expresiones, audio y grabación
 ├── assets/
 │   ├── audio/                  # Sonidos utilizados por LeBron
+│   ├── demos/                  # Vídeos MP4 y GIF de ambos filtros
 │   └── capturas/               # Capturas de demostración de ambos filtros
 ├── models/                     # Extractores MediaPipe y modelos de expresiones
 ├── scripts/
